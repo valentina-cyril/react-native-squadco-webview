@@ -12,7 +12,10 @@ A lightweight React Native SDK for integrating [Squad](https://squadco.com) paym
 - Works with Expo and bare React Native projects
 - Supports multiple payment channels (Card, Bank Transfer, USSD)
 - Customizable callbacks for payment events
-- No native code modifications required
+- No native code modifications required 
+
+ ![App Preview]( https://github.com/valentina-cyril/react-native-squadco-webview/raw/main/Screenshot-squadco.png "Screenshot of library in action")
+
 
 ## Installation
 
@@ -127,15 +130,6 @@ onError={(error) => {
 }}
 ```
 
-## Example App
-
-Check out the [example](./example) folder for a complete working implementation:
-
-```bash
-cd example
-npm install
-npm start
-```
 
 ## Getting Your API Keys
 
