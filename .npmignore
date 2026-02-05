@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (keep lib/)
+src/
+*.tsbuildinfo
+
+# Development files
+validate-build.js
+example/
+.github/
+.git/
+
+# Config files
+tsconfig.json
+babel.config.js
+.eslintrc*
+.prettierrc*
+
+# Testing
+**/*.test.*
+**/*.spec.*
+jest.config.js
+
+# Documentation drafts
+docs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
