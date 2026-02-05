@@ -4,6 +4,10 @@ A lightweight React Native SDK for integrating [Squad](https://squadco.com) paym
 
 [![npm version](https://img.shields.io/npm/v/react-native-squadco-webview.svg)](https://www.npmjs.com/package/react-native-squadco-webview)
 [![license](https://img.shields.io/npm/l/react-native-squadco-webview.svg)](https://github.com/valentina-cyril/react-native-squadco-webview/blob/main/LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg)](https://www.typescriptlang.org/)
+[![Expo](https://img.shields.io/badge/Expo-Compatible-black.svg)](https://expo.dev/)
+[![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android-lightgrey.svg)](https://reactnative.dev/)
+
 
 ## Features
 
@@ -153,6 +157,8 @@ MIT License - see the [LICENSE](./LICENSE) file for details.
 
 - [Squad Documentation](https://squadco.com/docs)
 - [GitHub Issues](https://github.com/valentina-cyril/react-native-squadco-webview/issues)
+
+**Keywords:** `react-native` `squad` `squadco` `habaripay` `payments` `payment-gateway` `nigeria` `fintech` `mobile-payments` `webview` `checkout` `typescript` `expo` `card-payments` `bank-transfer` `ussd`
 
 ---
 
